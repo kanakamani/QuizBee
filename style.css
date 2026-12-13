@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f4ff;
+    color: #222;
+}
+
+header {
+    background: #263b80;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.screen {
+    display: none;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+.screen.active {
+    display: block;
+}
+
+h2 {
+    text-align: center;
+    color: #263b80;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 15px;
+    margin: 25px 0;
+}
+
+button {
+    background: #263b80;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 13px 18px;
+    font-size: 15px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+button:hover {
+    background: #4059b5;
+}
+
+button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.grade-card,
+.chapter-card {
+    min-height: 55px;
+}
+
+.chapter-card.selected {
+    background: #159447;
+}
+
+.quiz-top,
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.leave-button {
+    background: #c62828;
+}
+
+.leave-button:hover {
+    background: #e53935;
+}
+
+.progress {
+    width: 100%;
+    height: 12px;
+    background: #ddd;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+#progressBar {
+    width: 0;
+    height: 100%;
+    background: #159447;
+    transition: width 0.3s;
+}
+
+.category-label {
+    color: #5266a5;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+#questionText {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+#optionsContainer {
+    display: grid;
+    gap: 12px;
+}
+
+.option {
+    width: 100%;
+    text-align: left;
+    background: #edf0fa;
+    color: #222;
+    border: 2px solid transparent;
+}
+
+.option:hover {
+    background: #dce4ff;
+}
+
+.option.selected {
+    border-color: #263b80;
+    background: #dce4ff;
+}
+
+#answerMessage {
+    color: #159447;
+}
+
+#resultDetails {
+    margin: 20px 0;
+    line-height: 1.8;
+}
+
+.result-row {
+    padding: 8px 0;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    .screen {
+        padding: 15px;
+    }
+}

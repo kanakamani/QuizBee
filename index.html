@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MathsQuiz.in</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>MathsQuiz.in</h1>
+<p>Learn Maths. Think Smart. Score High!</p>
+</header>
+
+<main>
+<section id="homePage" class="screen active">
+<h2>Select Your Grade</h2>
+<div id="gradeGrid" class="grid"></div>
+</section>
+
+<section id="chapterPage" class="screen">
+<h2 id="gradeHeading">Select Your Chapter</h2>
+<div id="chapterGrid" class="grid"></div>
+<p id="chapterMessage"></p>
+<button id="startButton" type="button" onclick="startTest()" disabled>
+                Start Test
+</button>
+</section>
+
+<section id="quizPage" class="screen">
+<h2 id="quizGrade"></h2>
+<div class="quiz-top">
+<p id="questionCounter"></p>
+<button class="leave-button" type="button" onclick="leaveTest()">
+                    LEAVE TEST
+</button>
+</div>
+
+<div class="progress">
+<div id="progressBar"></div>
+</div>
+
+<p id="questionCategory" class="category-label"></p>
+<h3 id="questionText"></h3>
+<div id="optionsContainer"></div>
+<p id="answerMessage" aria-live="polite"></p>
+
+<div class="navigation">
+<button id="previousButton" type="button" onclick="previousQuestion()">
+                    Previous
+</button>
+<button id="nextButton" type="button" onclick="nextQuestion()" disabled>
+                    Next Question
+</button>
+</div>
+</section>
+
+<section id="resultPage" class="screen">
+<h2>Test Results</h2>
+<h3 id="scoreText"></h3>
+<h3 id="percentageText"></h3>
+<p id="resultMessage"></p>
+<div id="resultDetails"></div>
+<button type="button" onclick="retakeTest()">Retake Test</button>
+<button type="button" onclick="newTest()">New Test</button>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
